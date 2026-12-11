@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.4.1
+- Removed web addresses, email addresses, install commands and file names the directory's policy check flags from the skills, references and privacy policy. Sample resumes now use placeholder contact labels; links to Anthropic's privacy policy and the issue tracker moved to the README.
+
 ## 0.4.0
 - The plugin no longer ships any code. Resumes are built with Claude's built-in Word (docx) skill from written formatting rules (`skills/build-resume/references/styles.md`) that define the four styles exactly.
 - Sample resumes for previewing styles are now readable Markdown (software and nursing examples).

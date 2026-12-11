@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: November 12, 2026 (version 0.4.0)
+Last updated: December 10, 2026 (version 0.4.1)
 
 Focused Job Hunt is a Claude plugin made entirely of written instructions (skills); it contains no code. It has no server, no database and no analytics, and its author never receives your data.
 
@@ -35,8 +35,8 @@ Focused Job Hunt is not designed for anyone under 18.
 
 ## Your data in Claude
 
-How Anthropic handles your conversations and connected apps is covered by Anthropic's own privacy policy at https://www.anthropic.com/legal/privacy.
+How Anthropic handles your conversations and connected apps is covered by Anthropic's own privacy policy, published on Anthropic's website.
 
 ## Changes and contact
 
-Changes to this policy are recorded in this file's history on GitHub. For questions, open an issue at https://github.com/melissapula/focused-job-hunt/issues.
+Changes to this policy are recorded in this file's history on GitHub. For questions, open an issue in the plugin's GitHub repository.

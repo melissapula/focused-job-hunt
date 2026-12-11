@@ -2,22 +2,9 @@
 
 An honest, end-to-end job search for Claude, in four skills, for any field: software, healthcare, teaching, trades, new grads and career changers. You answer a setup interview once; after that Claude searches your job boards, builds tailored one-page resumes from facts you've confirmed, and keeps an application tracker current from your email and job sites. It never invents experience, never signs in for you, and never applies or sends anything without asking.
 
-## Install
+## Getting started
 
-Focused Job Hunt is designed for the Claude app, where Claude Docs, Gmail and Claude in Chrome are available. Add it from the plugin directory once it's listed, then say "set up my job search".
-
-In Claude Code (2.1.275 or later):
-
-```
-/plugin install focused-job-hunt --marketplace melissapula/focused-job-hunt
-```
-
-On older Claude Code versions:
-
-```
-/plugin marketplace add melissapula/focused-job-hunt
-/plugin install focused-job-hunt@focused-job-hunt
-```
+Focused Job Hunt is designed for the Claude app, where Claude Docs, Gmail and Claude in Chrome are available. Add it from the plugin directory, then say "set up my job search".
 
 ## The skills
 
@@ -60,7 +47,7 @@ This plugin has no server and sends your data nowhere outside your own Claude ac
 
 ## Privacy
 
-See the [Privacy Policy](PRIVACY.md). In short: no server, nothing sent outside your own Claude account and connected apps, and everything stored in your own Claude Docs.
+See the [Privacy Policy](PRIVACY.md). How Anthropic handles your conversations and connected apps is covered by [Anthropic's privacy policy](https://www.anthropic.com/legal/privacy). Questions or problems: [open an issue](https://github.com/melissapula/focused-job-hunt/issues). In short: no server, nothing sent outside your own Claude account and connected apps, and everything stored in your own Claude Docs.
 
 ## Honesty rules
 

@@ -7,7 +7,7 @@ description: >
   updates their Job Application Tracker doc with new applications, status changes, recruiter
   leads and follow-ups.
 metadata:
-  version: "0.4.0"
+  version: "0.4.1"
 ---
 
 # Job Tracker
@@ -33,7 +33,7 @@ Read only job-related mail. Search with `after:YYYY/MM/DD` at the cutoff, in par
 - offers: `("offer letter" OR "job offer" OR "pleased to offer")`
 - recruiters: `(recruiter OR opportunity OR "your background" OR "your profile")`
 - employers already in the tracker: one search for their names or email domains
-- job-board notifications: `from:(` the domains of the user's platforms, for example linkedin.com, indeed.com `)`
+- job-board notifications: a `from:` search on the sender domains of the user's job platforms (for example LinkedIn's and Indeed's)
 
 Open a thread only when it looks job-related; skip personal mail that slips into results. Match company and role from the body, not the subject. Read the user's own sent replies on those threads so the tracker reflects what they already did.
 

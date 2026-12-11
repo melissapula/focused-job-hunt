@@ -1,6 +1,6 @@
 # Sample resume: registered nurse (fictional)
 
-Use this to preview resume styles. Every person, employer and link here is made up.
+Use this to preview resume styles. Every person and employer here is made up, and the contact details are placeholder labels with no real addresses behind them.
 
 **Resume preferences:** section order Professional Summary, Licenses & Certifications, Clinical Experience, Earlier Experience, Clinical Skills, Education (the Skills and Experience sections are retitled for nursing).
 
@@ -9,8 +9,7 @@ Use this to preview resume styles. Every person, employer and link here is made 
 - Name: Riley Example
 - Location: Fargo, ND
 - Phone: 555-555-0142
-- Email: riley@example.com
-- LinkedIn: https://www.linkedin.com/in/example-rn
+- Email and LinkedIn: placeholders. Show them as the words "Email" and "LinkedIn" in the contact line, styled like links, with no real target.
 
 ## Summary
 

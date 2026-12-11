@@ -7,7 +7,7 @@ description: >
   their career profile, job filters and job platforms to a Claude Doc, and creates their
   Job Application Tracker doc.
 metadata:
-  version: "0.4.0"
+  version: "0.4.1"
 ---
 
 # Focused Job Hunt Setup
@@ -52,7 +52,7 @@ Collect, in this order:
 
 ## 3. Optional repo verification
 
-Only if the user said yes and their computer is linked: request access to their repos folder, read each relevant repo's README, dependency files (package.json, requirements.txt / pyproject.toml, go.mod and so on) and spec docs, and record verified tools and notable work (tests, CI, payments, sign-in, data integrity) in the profile's Projects section, marked "verified from repo". Describe what the code does; a dependency alone is not proof of depth. Show the user what you found and save only what they confirm.
+Only if the user said yes and their computer is linked: request access to their repos folder, read each relevant repo's README, dependency lists (the files that name the libraries a project uses) and spec docs, and record verified tools and notable work (tests, CI, payments, sign-in, data integrity) in the profile's Projects section, marked "verified from repo". Describe what the code does; a dependency alone is not proof of depth. Show the user what you found and save only what they confirm.
 
 ## 4. Save
 

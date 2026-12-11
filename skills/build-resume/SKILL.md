@@ -7,7 +7,7 @@ description: >
   user's Job Hunt Profile, and reports any requirements the user doesn't meet instead of
   overstating them.
 metadata:
-  version: "0.4.0"
+  version: "0.4.1"
 ---
 
 # Build Resume

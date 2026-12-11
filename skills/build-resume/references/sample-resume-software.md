@@ -1,6 +1,6 @@
 # Sample resume: software developer (fictional)
 
-Use this to preview resume styles. Every person, employer and link here is made up.
+Use this to preview resume styles. Every person and employer here is made up, and the contact details are placeholder labels with no real addresses behind them.
 
 **Resume preferences:** default section order; the Skills section is titled "Technical Skills".
 
@@ -10,9 +10,7 @@ Use this to preview resume styles. Every person, employer and link here is made 
 - Headline: Full-Stack Engineer · TypeScript, Angular, NestJS
 - Location: Duluth, MN (Remote)
 - Phone: 555-555-0100
-- Email: jordan@example.com
-- LinkedIn: https://www.linkedin.com/in/example
-- GitHub: https://github.com/example
+- Email, LinkedIn and GitHub: placeholders. Show them as the words "Email", "LinkedIn" and "GitHub" in the contact line, styled like links, with no real target.
 
 ## Summary
 
@@ -40,8 +38,8 @@ Full-stack developer since 2019 building Angular front ends and NestJS services.
 
 ## Projects
 
-- **Recipe Planner** (https://github.com/example/recipe-planner) — Angular + NestJS meal planner with PostgreSQL and user sign-in.
-- **Trail Log** (https://github.com/example/trail-log) — React side project mapping hikes with a small Node API.
+- **Recipe Planner** — Angular + NestJS meal planner with PostgreSQL and user sign-in.
+- **Trail Log** — React side project mapping hikes with a small Node API.
 
 ## Certifications
 
