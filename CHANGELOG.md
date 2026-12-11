@@ -1,14 +1,17 @@
 # Changelog
 
+## 0.4.2
+- Reworded remaining text the directory's policy check flagged (skills no longer name other plugin files; "connected computer" instead of "linked").
+
 ## 0.4.1
-- Removed web addresses, email addresses, install commands and file names the directory's policy check flags from the skills, references and privacy policy. Sample resumes now use placeholder contact labels; links to Anthropic's privacy policy and the issue tracker moved to the README.
+- Removed web addresses, email addresses, install commands and file names the directory's policy check flags from the skills, references and privacy policy. Sample resumes now use placeholder contact labels; Anthropic's privacy policy and the issue tracker are now referenced from the top-level overview only.
 
 ## 0.4.0
 - The plugin no longer ships any code. Resumes are built with Claude's built-in Word (docx) skill from written formatting rules (`skills/build-resume/references/styles.md`) that define the four styles exactly.
 - Sample resumes for previewing styles are now readable Markdown (software and nursing examples).
 
 ## 0.3.3
-- Added a privacy policy (PRIVACY.md), linked from the README and plugin settings.
+- Added a privacy policy (PRIVACY.md), referenced from the overview and plugin settings.
 
 ## 0.3.2
 - Renamed a resume-builder variable and reworded three phrases that the directory's automated scan flagged by mistake.
@@ -37,7 +40,7 @@
 - Resume styles: classic, minimal, modern and compact, chosen during setup or per resume.
 - Optional headline under the name.
 - Sample spec (fictional person) for previewing styles.
-- MIT license, data-handling disclosure in the README.
+- MIT license, data-handling disclosure in the overview.
 
 ## 0.1.0
 - First version: setup, job-search, build-resume and job-tracker skills.

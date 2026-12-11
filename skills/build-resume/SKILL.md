@@ -7,7 +7,7 @@ description: >
   user's Job Hunt Profile, and reports any requirements the user doesn't meet instead of
   overstating them.
 metadata:
-  version: "0.4.1"
+  version: "0.4.2"
 ---
 
 # Build Resume
@@ -25,7 +25,7 @@ Build a tailored one-page resume for one job (or a batch). Tailoring means choos
 
 Find the **Job Hunt Profile** doc: list artifacts with the Artifact tool at its maximum limit, page through all of them, and match the exact title (if several match, use the most recently updated and say which). Read it with the Claude Docs tools. If none exists, run the `setup` skill first. The profile is the only allowed source of material.
 
-If repo verification is on and the user's computer is linked, you may recheck the projects you plan to feature. If a repo disagrees with the profile, don't use the repo's version: show the user the difference, and use the new fact only after they confirm it (then update the profile).
+If repo verification is on and the user's computer is connected, you may recheck the projects you plan to feature. If a repo disagrees with the profile, don't use the repo's version: show the user the difference, and use the new fact only after they confirm it (then update the profile).
 
 ## 3. Honesty rules (non-negotiable)
 

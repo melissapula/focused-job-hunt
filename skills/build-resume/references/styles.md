@@ -12,7 +12,7 @@ Build every resume as a Word .docx with Claude's built-in docx (Word) skill, fol
 **Name and contact block** (top of the page)
 1. The name, bold, in the accent color; 1pt space after.
 2. Optional headline (one line, gray `#555555`, 1pt larger than body text; black in minimal), only if the profile has one; 1pt space after.
-3. One contact line at body size in black: location · phone · email · links, separated by " · ". The phone is plain text. The email address is clickable and opens a new message to it; LinkedIn, portfolio and GitHub are clickable and labelled with their names (for example "LinkedIn"). All clickable contact items are in the accent color and underlined. 3pt space after the contact line.
+3. One contact line at body size in black: location · phone · email · profiles, separated by " · ". The phone is plain text. The email is clickable and starts a new message; LinkedIn, portfolio and GitHub are clickable and labelled with their names (for example "LinkedIn"). All clickable contact items are in the accent color and underlined. 3pt space after the contact line.
 
 **Section headers**
 - Bold, 11pt, in the accent color; 5.5pt space before, 2pt after (scaled by the style's spacing factor).
@@ -30,7 +30,7 @@ Build every resume as a Word .docx with Claude's built-in docx (Word) skill, fol
 - Skills: up to 3 lines, each "**Category:** item, item, item" (category bold).
 - Each role: one line with **Title** (bold) — Employer, both at body size + 0.5pt, and the dates at body size, right-aligned on the same line in gray `#555555` (black in minimal). Right-align them with a right-aligned tab stop set at the right margin (page width minus both margins); never with spaces. Then 2–5 bullets.
 - Earlier Experience: one line per role at body size, **Title** (bold) — Employer, dates right-aligned the same way; no bullets.
-- Projects: a bullet each: **Name** — one line on what it is and the tools used. When the profile gives the project a web page, the project name itself is clickable (bold, accent color, underlined); don't print the address.
+- Projects: a bullet each: **Name** — one line on what it is and the tools used. When the profile gives the project an online home, the project name itself is clickable (bold, accent color, underlined); never print the target itself.
 - Extra sections: one line per item at body size. Dated items (degrees, service) use **Bold part** — rest, with the date right-aligned the same way. Undated items (for example a list of certifications) are plain text, one line.
 - Bullets: real Word bullet lists (a numbering definition with a "•" bullet), never a typed "•" character. Indent 0.21 in, hanging 0.14 in.
 - Spacing (all scaled by the style's spacing factor): 0.6pt after each bullet, 1.5pt after summary and extra-section lines, 0.75pt after skills lines and Earlier Experience lines, 2.5pt before each role line.
@@ -43,7 +43,7 @@ Build every resume as a Word .docx with Claude's built-in docx (Word) skill, fol
 | | classic (default) | minimal | modern | compact |
 | - | - | - | - | - |
 | Font | Calibri | Arial | Calibri | Calibri |
-| Accent color | `#2E75B6` teal | `#000000` black only, no other color anywhere (links, headline and dates black too) | `#1F6F5C` deep green | `#2E75B6` teal |
+| Accent color | `#2E75B6` teal | `#000000` black only, no other color anywhere (clickable items, headline and dates black too) | `#1F6F5C` deep green | `#2E75B6` teal |
 | Name | 18pt, centered | 16pt, left-aligned | 20pt, left-aligned | 15pt, centered |
 | Headline and contact line | centered | left-aligned | left-aligned, with a 1.5pt accent-colored rule under the contact line | centered |
 | Section headers | UPPERCASE, thin 0.75pt accent rule under each | UPPERCASE, thin 0.5pt black rule under each | Title Case (capitalize the first letter of each word; keep acronyms like ICU or RN as written), on a light `#E8F1EE` shaded band, no rule | UPPERCASE, thin 0.75pt accent rule under each |

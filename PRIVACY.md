@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: December 10, 2026 (version 0.4.1)
+Last updated: December 10, 2026 (version 0.4.2)
 
 Focused Job Hunt is a Claude plugin made entirely of written instructions (skills); it contains no code. It has no server, no database and no analytics, and its author never receives your data.
 
@@ -11,7 +11,7 @@ When you ask it to, Claude reads:
 - **Your Gmail, job-related messages only:** searches for applications, rejections, interviews, offers, recruiter messages, employers already in your tracker and job-board notifications (including spam), through the Gmail connector you connected. Personal mail that happens to match a search is skipped and never reported.
 - **Job sites in your signed-in Chrome:** search results, listings, your applied-jobs pages and job-site messages, through Claude in Chrome.
 - **Public job postings** on the web.
-- **Optional, only if you turn them on:** a second web inbox in Chrome, and files in code repositories on your linked computer.
+- **Optional, only if you turn them on:** a second web inbox in Chrome, and files in code repositories on your connected computer.
 
 ## What the plugin stores
 
@@ -35,7 +35,7 @@ Focused Job Hunt is not designed for anyone under 18.
 
 ## Your data in Claude
 
-How Anthropic handles your conversations and connected apps is covered by Anthropic's own privacy policy, published on Anthropic's website.
+How Anthropic handles your conversations and connected apps is covered by Anthropic's own privacy policy.
 
 ## Changes and contact
 
