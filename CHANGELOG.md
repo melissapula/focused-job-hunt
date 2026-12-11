@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.4.3
+- Skills now always name reference files with their folder, so file names aren't mistaken for web addresses by the directory's policy check.
+
 ## 0.4.2
 - Reworded remaining text the directory's policy check flagged (skills no longer name other plugin files; "connected computer" instead of "linked").
 

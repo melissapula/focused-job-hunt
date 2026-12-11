@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: December 10, 2026 (version 0.4.2)
+Last updated: December 11, 2026 (version 0.4.3)
 
 Focused Job Hunt is a Claude plugin made entirely of written instructions (skills); it contains no code. It has no server, no database and no analytics, and its author never receives your data.
 
@@ -8,7 +8,7 @@ Focused Job Hunt is a Claude plugin made entirely of written instructions (skill
 
 When you ask it to, Claude reads:
 - **Your Job Hunt Profile and Job Application Tracker:** Claude Docs in your own Claude account.
-- **Your Gmail, job-related messages only:** searches for applications, rejections, interviews, offers, recruiter messages, employers already in your tracker and job-board notifications (including spam), through the Gmail connector you connected. Personal mail that happens to match a search is skipped and never reported.
+- **Your Gmail, job-related messages only:** searches for applications, rejections, interviews, offers, recruiter messages, employers already in your tracker and job-board notifications (including spam), through your Gmail connector. Personal mail that happens to match a search is skipped and never reported.
 - **Job sites in your signed-in Chrome:** search results, listings, your applied-jobs pages and job-site messages, through Claude in Chrome.
 - **Public job postings** on the web.
 - **Optional, only if you turn them on:** a second web inbox in Chrome, and files in code repositories on your connected computer.
@@ -21,9 +21,9 @@ When you ask it to, Claude reads:
 
 ## What the plugin sends
 
-- The plugin sends your data to no service outside your own Claude account and the apps you connected (Gmail, Chrome, Claude Docs).
+- The plugin sends your data to no service outside your own Claude account and your Gmail, Chrome and Claude Docs.
 - It never sends, replies to, archives, deletes or labels email, never applies, messages or withdraws on job sites, and never signs in for you. Those actions happen only if you ask Claude in chat.
-- The plugin contains no code. Resumes are made with Claude's built-in Word (docx) skill inside Claude's own workspace.
+- The plugin contains no code. Resumes are made by Claude's own Word skill inside Claude's own workspace.
 
 ## Sensitive details
 

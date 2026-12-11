@@ -60,4 +60,4 @@ Options any style accepts, from the profile's resume preferences:
 
 ## Previewing the styles
 
-To show a user the styles, build one of the sample resumes in this folder (`sample-resume-software.md` or `sample-resume-nursing.md`, whichever is closer to their field) once per style, convert each to PDF, and send the PDFs or a side-by-side preview image. The samples are fictional people.
+To show a user the styles, build one of the sample resumes in the build-resume skill's references folder (`references/sample-resume-software.md` or `references/sample-resume-nursing.md`, whichever is closer to their field) once per style, convert each to PDF, and send the PDFs or a side-by-side preview image. The samples are fictional people.
